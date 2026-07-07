@@ -124,7 +124,7 @@ export const Footer: React.FC = () => {
         <div className="border-t border-stroke/50 pt-8 mt-24 md:mt-36 flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-muted font-light">
           {/* Left: copyright */}
           <div>
-            &copy; {new Date().getFullYear()} Michael Smith. Made with care.
+            &copy; {new Date().getFullYear()} Naveen Vadla. Made with care.
           </div>
 
           {/* Center: availability pulsing dot */}
